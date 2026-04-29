@@ -1,0 +1,1 @@
+function find() { var t = document.getElementById('text').value; var seen = {}; var dups = ''; for (var i = 0; i < t.length; i++) { if (seen[t[i]]) dups += t[i]; else seen[t[i]] = true; } document.getElementById('result').textContent = dups || 'Duplikat yoq'; }
